@@ -3,3 +3,11 @@ __pycache__/
 .venv/
 .env
 .pytest_cache/
+
+# What the main script saves: accounts, browser profiles, statistics
+created_accounts.json
+NewProfile*/
+NewAccountProfile/
+live_*.json
+session_stats_*.json
+session_history_*.json
